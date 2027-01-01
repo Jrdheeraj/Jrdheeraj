@@ -227,7 +227,7 @@
   <br /><br />
   <img src="https://img.shields.io/badge/Total%20Issues%20%28Excl.%20PRs%29-0-0A0F1C?style=for-the-badge&logo=github&logoColor=7B2CBF" alt="Total issues authored across repositories excluding pull requests" />
   <br /><br />
-  <img src="https://img.shields.io/badge/Contributions%20%282026%29-260-111827?style=for-the-badge&logo=github&logoColor=00D4FF" alt="Total contributions in the current year" />
+  <img src="https://img.shields.io/badge/Contributions%20%282027%29-0-111827?style=for-the-badge&logo=github&logoColor=00D4FF" alt="Total contributions in the current year" />
   <br /><br />
   <sub>Cross-repository totals refresh daily via workflow or manual dispatch. Repository badges can be live; static README totals are scheduled.</sub>
   <!-- GITHUB_STATS:END -->
